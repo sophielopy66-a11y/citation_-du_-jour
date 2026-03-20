@@ -1,0 +1,31 @@
+# Fichiers à ignorer si jamais vous allez synchroniser avec Git
+
+# Fichiers de système
+.DS_Store
+Thumbs.db
+
+# Fichiers d'éditeur
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Fichiers d'environnement
+.env
+.env.local
+.env.*.local
+
+# Dossiers temporaires
+node_modules/
+dist/
+build/
+
+# Fichiers de logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+
+# Cache
+.cache/
+*.cache
